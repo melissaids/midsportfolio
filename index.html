@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio MIDS</title>
+  <link rel="icon" href="image/Logofondclair.ico" type="image/x-icon">
+  <link rel="stylesheet" href="stylemids.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Partie menu du portfolio-->
+  <header class="navbar">
+    <div class="logo"><a href="#accueil"><img src="image/logoclair.png" alt="Logomidsmenu"></a></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#apropos">Me concernant</a></li>
+        <li><a href="#parcours"> Mon Parcours</a></li>
+        <li><a href="#projets">Mes Projets</a></li>
+        <li><a href="#contact" class="btn-nav">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Partie principale du portfolio-->
+  <main>
+    <section id="accueil" class="hero">
+      <p class="badge">étudiante en informatique</p>
+      <h1>Bienvenue sur mon <span id="accueil-title">portfolio</span></h1>
+      <a href="#projets" id="boutonprojet" class="btn-primary">Voir mes projets</a>
+    </section>
+    <!-- Partie à propos de moi-->
+    <section id="apropos" class="section">
+      <h2>Me concernant</h2>
+      <div class="card about-card">
+        <p>
+          Je suis actuellement étudiante en BUT Informatique à l'Université Gustave Eiffel.
+        </p>
+      </div>
+    </section>
+    <!-- Partie Parcours / compétences-->
+    <section id="parcours" class="section">
+      <h2>Mon parcours</h2>
+        <div class="Cheminscolaire">
+        <div class="etape1">
+          <div class="contenu">
+            <span class="date">2026 - Actuellement</span>
+            <h3>Université Gustave Eiffel, IUT de Champs-sur-Marne</h3>
+            <p>BUT INFORMATIQUE</p>
+            <div class="tags">
+              <span>HTML / CSS</span>
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Linux</span>
+              <span>Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="etape2">
+        <div class="contenu">
+          <span class="date">2026 - Actuellement</span>
+          <h3>Université Gustave Eiffel, IUT de Champs-sur-Marne</h3>
+          <p>BUT INFORMATIQUE</p>
+          <div class="tags">
+            <span>HTML / CSS</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Linux</span>
+            <span>Architecture</span>
+          </div>
+        </div>
+        </div>
+
+        <div class="etape3">
+        <div class="contenu">
+          <span class="date">2026 - Actuellement</span>
+          <h3>Université Gustave Eiffel, IUT de Champs-sur-Marne</h3>
+          <p>BUT INFORMATIQUE</p>
+          <div class="tags">
+            <span>HTML / CSS</span>
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Linux</span>
+            <span>Architecture</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partie porjet sous forme de card-->
+    <section id="projets" class="section">
+      <h2>Mes Projets réalisés</h2>
+      <div class="projects-grid">
+        <article class="card-project-card">
+          <img src="image/lireetpartager.png" alt="Lire & Partager" id="photocard">
+          <h3>Lire & Partager</h3>
+          <p>Projet de librairie Fictif</p>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+          <span class="tag">PHP</span>
+          <p>Projet réalisé dans le cadre de mon DUT Informatique, il s'agit d'une librairie fictive.</p>
+          <a href="lireetpartager.html" class="btn-primary">Voir le projet</a>
+        </article>
+
+        <article class="card-project-card">
+          <img src="image/paoetcia.png" alt="Pão & Cia" id="photocard">
+          <h3>Pão & Cia</h3>
+          <p>Projet de site web pour une boulangerie</p>
+          <span class="tag"> HTML </span>
+          <span class="tag"> CSS </span>
+          <span class="tag"> PHP </span>
+          <p>Projet réalisé dans le cadre de mon DUT Informatique, il s'agit d'une librairie fictive.</p>
+          <a href="paoetcia.html" class="btn-primary">Voir le projet</a>
+        </article>
+
+        <article class="card-project-card">
+          <img src="image/streetgourmand.png" alt="Street Gourmand" id="photocard">
+          <h3>Street Gourmand</h3>
+          <p>Projet de site web pour un street food</p>
+          <span class="tag"> HTML </span>
+          <span class="tag"> CSS </span>
+          <p>Projet réalisé dans le cadre de mon DUT Informatique, il s'agit d'une librairie fictive.</p>
+          <a href="https://github.com/..." class="btn-primary">Voir le projet</a>
+        </article>
+
+        <article class="card-project-card">
+          <img src="image/portfolio.png" alt="Portfolio" id="photocard">
+          <h3>Portfolio MIDS</h3>
+          <p>Réalisation d'un portfolio personnel</p>
+          <span class="tag"> HTML </span>
+          <span class="tag"> CSS </span>
+          <p>Projet réalisé dans le cadre de mon DUT Informatique, il s'agit d'une librairie fictive.</p>
+          <a href="https://github.com/..." class="btn-primary">Voir le projet</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Partie Contact -->
+    <section id="contact" class="section-contact-section">
+      <h2>Contact</h2>
+      <p>Vous pouvez me contacter via email à l'adresse suivante :</p>
+      <a href="mailto:melissa.inaciodossantos.pro@gmail.com">melissa.inaciodossantos.pro@gmail.com</a>
+    </section>
+  </main>
+
+  <!-- Partie footer-->
+  <footer class="footer">
+  <div class="footer-top">
+    <a href="index.html"><img src="image/Logoclair.png" alt="Logo MIDS" class="footer-logo" /></a>
+
+      <ul class="nav-links-footer">
+        <li><a href="#me-concernant">Me concernant</a></li>
+        <li><a href="#parcours">Mon Parcours</a></li>
+        <li><a href="#projets">Mes Projets</a></li>
+        <li><a href="#contact">Me contacter</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="footer-contact">
+    <a href="mailto:tonemail@exemple.com">Email</a>
+    <a href="https://linkedin.com/in/..." target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/..." target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <p class="footer-copy">©2026 Réalisé par <a href="https://github.com/melissaids/" target="_blank" rel="noopener">Melissa INACIO DOS SANTOS</a></p>
+</footer>
+
+
+</body>
+</html>
