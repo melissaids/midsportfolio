@@ -151,7 +151,14 @@ accueil.accueil-title {
   color: var(--bg);
   border-radius: 20px;
 }
-/* Partie Parcours/ compétences*/
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:hover {
+  color: var(--primary);
+}
+
 /* Partie Parcours/ compétences*/
 .Cheminscolaire {
   position: relative;
@@ -279,6 +286,62 @@ accueil.accueil-title {
   background-color: var(--primary);
   color: var(--bg);
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skill-card {
+  background: var(--accent);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Partie contact css */
+.contact-section {
+  background-color: var(--accent);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 1000px;
+  margin: 48px auto;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-info a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.contact-reseaux {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-reseaux a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
 
 
 /* Partie footer css */
